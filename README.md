@@ -2,7 +2,7 @@
 
 Search 600 made-up companies by name, former name or company number, with spelling mistakes allowed. Filter by state and status, and download the results or the full list as CSV.
 
-**Live page:** _add link_
+**Live page:** https://mikey3110.github.io/Company-Search/
 
 ## Run it
 
