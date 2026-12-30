@@ -1,4 +1,4 @@
-# Separate build attempt in another folder (not this repository)
+# Separate build attempt
 
 Exported by script from the saved Claude Code session `73558a20`. Message text is copied as saved. Tool calls are listed by short description; tool output and internal reasoning are left out. Personal email addresses are replaced with `[email removed]` (0 replaced).
 
